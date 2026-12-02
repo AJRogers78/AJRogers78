@@ -7,7 +7,7 @@ Full-Stack Software Engineer in the Greater Atlanta Area building **C#/.NET** an
 - **Frontend & Desktop:** Typescript, React, Electron, Tailwind CSS, shadcn/ui
 - **Infrastructure & Quality:** Windows Server (2019/2025), Active Directory, Hyper-V, Ubuntu Linux, Git, Github Actions, xUnit, Vitest, Playwright
 
-### Production WOrk (Private Repositories)
+### Production Work (Private Repositories)
 Most of my day-to-day engineering lives in private company repositories, including:
 - **POS / Pawn Management Platform:** Offline-first desktop suite (Electron, React, TypeScript, tRPC) backed by an ASP.NET Core (.NET 10) API, EF Core, SignalR, Redis replacing legacy .NET 4.8 RDS infrastructure.
 - **Offline-First Sync Worker:** Background C#/.NET service pairing encrypted local SQLite databases with central SQL Server using a transactional outbox pattern and conflict resolution for zero-data-loss operation across network outages.
@@ -16,6 +16,3 @@ Most of my day-to-day engineering lives in private company repositories, includi
 
 ### Featured Public Code
 - **[VeraFlag](https://github.com/AJRogers78/VeraFlag)** — Multi-tenant feature flag and encrypted secrets management Web API built in C#/.NET 10 with ASP.NET Core, Entity Framework Core, AES-256-GCM encryption, JWT/RBAC, automated EF Core audit interceptors, OpenAPI/Swagger, and xUnit tests.
-
----
-**Connect:** [LinkedIn](https://www.linkedin.com/in/ajrogers78)
